@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>BG.AI - Business Graphs</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      margin: 50px;
+      background: pink;
+    }
+    input, button {
+      padding: 10px;
+      margin: 10px;
+      border-radius: 5px;
+      border: 1px solid #ccc;
+    }
+    button {
+      cursor: pointer;
+      background-color: #007BFF;
+      color: white;
+      border: none;
+    }
+    button:hover {
+      background-color: #0056b3;
+    }
+
+    h1{
+      background-color: white;
+    }
+
+    h3{
+      background-color: pink;
+    }
+
+    #but1{
+      background-color: red;
+    }
+
+    #but2{
+      background-color: blue;
+    }
+
+    #but3{
+      background-color: green;
+    }
+  </style>
+</head>
+<body>
+  <h1>WELCOME TO GRAPH GENERATOR</h1>
+  <h2>Enter Your Data</h2>
+  <form action="/generate" method="post">
+    <label>X Values (comma separated):</label><br>
+    <input type="text" name="x_values" placeholder="e.g. 10,20,30,40,50" required><br>
+
+    <label>Y Values (comma separated):</label><br>
+    <input type="text" name="y_values" placeholder="e.g. 5,15,25,35,45" required><br>
+
+    <button id ="but1" name="chart" value="bar">Bar Chart</button>
+    <button  id ="but2" name="chart" value="line">Line Chart</button>
+    <button id ="but3"  name="chart" value="pie">Pie Chart</button>
+  </form>
+  <h3>VISUALIZE YOUR DATA UNDERSTAND YOUR DATA</h3>
+  <h5>:::created and develop by RAHUL:::</h5>
+</body>
+</html>
